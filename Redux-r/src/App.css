@@ -1,0 +1,157 @@
+/* Global */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main container */
+.app-container {
+  width: 420px;
+  margin-top: 60px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Input + Button Row */
+.input-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-container input:focus {
+  border-color: #6c63ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+}
+
+.input-container button {
+  padding: 12px 18px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-container button:hover {
+  background: #574ed1;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  background: #fdfdfd;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+li:hover {
+  transform: scale(1.02);
+  background: #fafafa;
+}
+
+/* Todo Text */
+.todo-text {
+  flex: 1;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Buttons */
+li button {
+  margin-left: 6px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #ffa502;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #cc8402;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ff4757;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+/* Update/Save Button */
+.save-btn {
+  background: #2ed573;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #218c4f;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
