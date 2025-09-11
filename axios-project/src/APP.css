@@ -1,0 +1,256 @@
+/* 🌟 Global Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #f0f4f8, #dfe9f3);
+  color: #333;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body:hover {
+  background: linear-gradient(135deg, #e8eff6, #d5e0eb); /* Subtle hover effect for body */
+}
+
+* {
+  box-sizing: border-box;
+  transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother, more natural transition */
+}
+
+/* 🌟 Title */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 40px; /* Slightly increased margin */
+  font-size: 2.5rem; /* Slightly larger title */
+  font-weight: 700;
+  letter-spacing: 0.06rem; /* Slightly more letter spacing */
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15); /* More pronounced text shadow */
+}
+
+/* 🌟 Section Wrapper */
+section {
+  background-color: #fff;
+  padding: 35px; /* Increased padding */
+  border-radius: 18px; /* More rounded corners */
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15); /* Stronger initial shadow */
+  margin-bottom: 35px; /* Adjusted margin */
+  animation: fadeIn 0.8s ease-out forwards; /* Slightly longer fade-in */
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+}
+
+section:hover {
+  transform: translateY(-8px); /* More pronounced lift on hover */
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22); /* Stronger shadow on hover */
+}
+
+/* 🌟 Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px; /* Increased gap */
+  max-width: 700px; /* Wider form */
+  margin: 0 auto;
+  padding: 30px; /* Increased padding */
+  border: 1px solid #e5e9ed; /* Lighter, more subtle border */
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07); /* Slightly stronger subtle shadow for form */
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 16px; /* Increased padding */
+  border: 1px solid #b0c4de; /* More distinct border color */
+  border-radius: 12px; /* More rounded input fields */
+  font-size: 18px; /* Larger font size */
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+  background: #fdfefe;
+  color: #333;
+}
+
+input:focus {
+  border-color: #5d9cec; /* Brighter, more vibrant focus border */
+  outline: none;
+  box-shadow: 0 0 12px rgba(93, 156, 236, 0.5); /* Brighter, more spread focus shadow */
+  transform: scale(1.01); 
+}
+
+/* 🌟 Buttons */
+button[type="submit"] {
+  padding: 16px 30px; /* Increased padding */
+  border: none;
+  border-radius: 12px; /* More rounded buttons */
+  background: linear-gradient(135deg, #6a93cb, #395b9d); /* New, slightly softer blue gradient */
+  color: white;
+  font-size: 18px; /* Larger font size */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2); /* Stronger initial shadow */
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #395b9d, #2a4376); /* Darker hover gradient */
+  transform: translateY(-5px) scale(1.07); /* More pronounced hover effect */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4); /* Stronger shadow on hover */
+}
+
+/* 🌟 Table Section */
+.table-section {
+  margin-top: 40px; /* Increased margin */
+  overflow-x: auto;
+}
+
+/* 🌟 Table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px; /* Increased margin */
+  border-radius: 15px; /* More rounded table corners */
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12); /* Stronger table shadow */
+}
+
+.data-table th,
+.data-table td {
+  padding: 18px 22px; /* Increased padding */
+  text-align: left;
+  border-bottom: 1px solid #eceff1; /* Lighter, more subtle border */
+}
+
+.data-table th {
+  background: linear-gradient(135deg, #6a93cb, #395b9d); /* Matching header gradient */
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04rem; /* More letter spacing */
+}
+
+.data-table tbody tr {
+  background: #fff;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: #f8fbfd; /* Very subtle alternating row color */
+}
+
+.data-table tbody tr:hover {
+  background: #eaf4ff; /* Brighter, softer hover background */
+  transform: scale(1.02); /* More pronounced hover */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* More subtle shadow on row hover */
+}
+
+/* 🌟 Action Buttons */
+.action-button {
+  padding: 12px 18px; /* Increased padding */
+  border: none;
+  border-radius: 10px; /* More rounded buttons */
+  cursor: pointer;
+  font-size: 16px; /* Larger font size */
+  font-weight: 500;
+  margin-right: 10px; /* Increased margin */
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smoother transition */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Stronger initial shadow */
+  color: #fff;
+}
+
+.edit-button {
+  background: linear-gradient(135deg, #ffdc66, #ffc107); /* Brighter, more vibrant edit button gradient */
+}
+
+.edit-button:hover {
+  background: linear-gradient(135deg, #ffc107, #ffa000); /* Darker hover gradient */
+  transform: translateY(-4px) scale(1.08); /* More pronounced hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Stronger shadow on hover */
+}
+
+.delete-button {
+  background: linear-gradient(135deg, #ff7171, #ff3b3b); /* Brighter, more vibrant delete button gradient */
+}
+
+.delete-button:hover {
+  background: linear-gradient(135deg, #ff3b3b, #cc2929); /* Darker hover gradient */
+  transform: translateY(-4px) scale(1.08); /* More pronounced hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Stronger shadow on hover */
+}
+
+/* 🌟 Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Even larger initial translateY */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+
+  section {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+  }
+
+  form {
+    gap: 18px;
+    padding: 20px;
+  }
+
+  input[type="text"],
+  input[type="email"] {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  button[type="submit"] {
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .table-section {
+    margin-top: 30px;
+  }
+
+  .data-table {
+    border-radius: 10px;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 14px 18px;
+  }
+
+  .action-button {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    margin-right: 6px;
+  }
+
+  .data-table td {
+    padding-left: 45%; /* Adjusted padding for smaller screens */
+  }
+
+  .data-table td::before {
+    width: calc(45% - 15px); /* Adjusted width for labels */
+    left: 10px;
+    padding-right: 10px;
+  }
+}
